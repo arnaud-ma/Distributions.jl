@@ -29,7 +29,7 @@ makedocs(;
 )
 
 deploydocs(;
-    repo = "github.com/JuliaStats/Distributions.jl.git",
-    versions = ["stable" => "v^", "v#.#", "dev" => "master"],
-    push_preview = true,
+    repo="github.com/arnaud-ma/Distributions.jl.git",
+    devbranch="doc-preview",
+    push_preview=true,
 )
